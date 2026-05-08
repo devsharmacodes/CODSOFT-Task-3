@@ -16,7 +16,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # ── 1. Load Data ─────────────────────────────────────────────────────────────
-df = pd.read_csv('/mnt/user-data/uploads/advertising.csv')
+df = pd.read_csv(r'C:\Users\as330\OneDrive\Desktop\GIT\advertising.csv')
 print("=" * 60)
 print("SALES PREDICTION - ADVERTISING DATASET")
 print("=" * 60)
@@ -63,7 +63,7 @@ axes[1, 2].set_title('Feature Budget Distributions', fontsize=12, fontweight='bo
 axes[1, 2].set_ylabel('Budget ($000s)', fontsize=11)
 
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/eda_plots.png', dpi=150, bbox_inches='tight')
+plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-3\eda_plots.png', dpi=150, bbox_inches='tight')
 plt.close()
 print("\n✓ EDA plots saved.")
 
@@ -135,7 +135,7 @@ for ax, metric in zip(axes, metrics):
                 f'{val:.3f}', ha='center', va='bottom', fontsize=10, fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/model_comparison.png', dpi=150, bbox_inches='tight')
+plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-3\model_comparison.png', dpi=150, bbox_inches='tight')
 plt.close()
 print("✓ Model comparison plot saved.")
 
@@ -163,7 +163,7 @@ axes[1].set_ylabel('Residuals', fontsize=12)
 axes[1].set_title('Residual Plot', fontsize=13, fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/actual_vs_predicted.png', dpi=150, bbox_inches='tight')
+plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-3\actual_vs_predicted.png', dpi=150, bbox_inches='tight')
 plt.close()
 print("✓ Actual vs Predicted plot saved.")
 
@@ -180,7 +180,7 @@ for bar, val in zip(bars, feat_df['Importance']):
     ax.text(val + 0.002, bar.get_y() + bar.get_height() / 2,
             f'{val:.3f}', va='center', fontsize=11, fontweight='bold')
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/feature_importance.png', dpi=150, bbox_inches='tight')
+plt.savefig(r'C:\Users\as330\OneDrive\Desktop\GIT\CODSOFT-Task-3\feature_importance.png', dpi=150, bbox_inches='tight')
 plt.close()
 print("✓ Feature importance plot saved.")
 
@@ -198,4 +198,4 @@ sample_preds = gb_model.predict(samples)
 samples['Predicted_Sales'] = sample_preds.round(2)
 print(samples.to_string(index=False))
 
-print("\n✓ All outputs saved to /mnt/user-data/outputs/")
+print("\n✓ All outputs saved to C:\\Users\\as330\\OneDrive\\Desktop\\GIT\\CODSOFT-Task-3\\")
